@@ -1,1 +1,0 @@
-* 1. [TODO](https://theaisummer.com/medical-image-python/)
