@@ -1,1 +1,0 @@
-[вавыав](https://github.com/jeannefukumaru/cookiecutter-ml)
